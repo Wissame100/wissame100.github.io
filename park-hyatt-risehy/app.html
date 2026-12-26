@@ -38,8 +38,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<script>/* v6 cache-bust: force fresh page, old cached copy had oversized Tfaya button */
-(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=6(&|$)/.test(location.search)){location.replace(location.pathname+'?v=6'+location.hash);}}catch(e){}})();
+<script>/* v8 cache-bust: force fresh page, old cached copy had oversized Tfaya button */
+(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=8(&|$)/.test(location.search)){location.replace(location.pathname+'?v=8'+location.hash);}}catch(e){}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -202,11 +202,85 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
 .tfaya-dish-card .tfaya-base{color:var(--accent);font-weight:800;margin-top:8px}
 .tfaya-grid .tfaya-item[open]{grid-column:1/-1}
 .tfaya-detail{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:6px 18px 16px;margin-top:10px}
+
+/* risehy-anim: smooth motion like Adobe Dreamweaver page */
+@keyframes rhFadeDown{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes rhFadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes rhViewIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes rhExpand{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes rhHeroZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+header.top{animation:rhFadeDown .55s cubic-bezier(.22,.61,.36,1) both}
+nav.main button{animation:rhFadeUp .5s cubic-bezier(.22,.61,.36,1) both;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease}
+nav.main button:nth-child(1){animation-delay:.05s}nav.main button:nth-child(2){animation-delay:.1s}
+nav.main button:nth-child(3){animation-delay:.15s}nav.main button:nth-child(4){animation-delay:.2s}
+nav.main button:nth-child(5){animation-delay:.25s}nav.main button:nth-child(6){animation-delay:.3s}
+nav.main button:nth-child(7){animation-delay:.35s}nav.main button:nth-child(8){animation-delay:.4s}
+nav.main button:nth-child(9){animation-delay:.45s}
+nav.main button:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(60,40,20,.14)}
+nav.main button:active{transform:scale(.96)}
+.langs button{transition:background .25s ease,color .25s ease,transform .2s ease}
+.langs button:active{transform:scale(.94)}
+.hero>img{animation:rhHeroZoom 1.6s cubic-bezier(.22,.61,.36,1) both}
+.hero .hc>*{animation:rhFadeUp .7s cubic-bezier(.22,.61,.36,1) both}
+.hero .hc>*:nth-child(1){animation-delay:.15s}.hero .hc>*:nth-child(2){animation-delay:.25s}
+.hero .hc>*:nth-child(3){animation-delay:.35s}.hero .hc>*:nth-child(4){animation-delay:.45s}
+.hero .hc>*:nth-child(5){animation-delay:.55s}.hero .hc>*:nth-child(6){animation-delay:.65s}
+section.view.on{animation:rhViewIn .45s cubic-bezier(.22,.61,.36,1) both}
+.btn,button.f{transition:transform .25s ease,box-shadow .25s ease,background .25s ease,opacity .45s ease}
+.btn:hover,button.f:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,40,20,.18)}
+.btn:active,button.f:active{transform:scale(.97)}
+.card{transition:transform .3s cubic-bezier(.22,.61,.36,1),box-shadow .3s ease,opacity .55s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(60,40,20,.16)}
+.card:active{transform:scale(.985)}
+.card img{transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.card:hover img{transform:scale(1.04)}
+html.js-anim .reveal{opacity:0;transform:translateY(20px)}
+html.js-anim .reveal.in{opacity:1;transform:none;transition:opacity .55s ease,transform .55s cubic-bezier(.22,.61,.36,1),box-shadow .3s ease}
+html.js-anim .reveal.in:hover{transform:translateY(-4px)}
+details[open]>*:not(summary){animation:rhExpand .4s cubic-bezier(.22,.61,.36,1) both}
+summary{transition:background .25s ease}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ html.js-anim .reveal{opacity:1;transform:none}
+}
+
+/* rh-drawer: side menu like Adobe page */
+.rh-burger{flex:0 0 auto;width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;transition:transform .2s ease,box-shadow .25s ease}
+.rh-burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .35s cubic-bezier(.22,.61,.36,1),opacity .25s ease}
+.rh-burger:hover{box-shadow:0 6px 16px rgba(60,40,20,.14)}
+.rh-burger:active{transform:scale(.94)}
+body.drawer-open .rh-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.drawer-open .rh-burger span:nth-child(2){opacity:0}
+body.drawer-open .rh-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.rh-backdrop{position:fixed;inset:0;background:rgba(20,14,8,.5);backdrop-filter:blur(2px);z-index:80;opacity:0;transition:opacity .35s ease}
+body.drawer-open .rh-backdrop{opacity:1}
+.rh-drawer{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(320px,86vw);background:var(--bg);z-index:90;box-shadow:0 20px 60px rgba(0,0,0,.3);padding:18px 16px 28px;overflow-y:auto;transform:translateX(-105%);transition:transform .4s cubic-bezier(.22,.61,.36,1),visibility 0s linear .4s;visibility:hidden}
+html[dir="rtl"] .rh-drawer{transform:translateX(105%)}
+body.drawer-open .rh-drawer{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.22,.61,.36,1),visibility 0s}
+.rh-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.rh-drawer-head b{font-size:1.05rem}
+.rh-close{width:40px;height:40px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font-size:1rem;cursor:pointer;transition:transform .2s ease}
+.rh-close:active{transform:scale(.92)}
+.rh-drawer nav.main{flex-direction:column;flex-wrap:nowrap;gap:8px;padding:0}
+.rh-drawer nav.main button{width:100%;text-align:start;padding:13px 16px;border-radius:14px;font-size:1rem;animation:none}
+body.drawer-open .rh-drawer nav.main button{animation:rhFadeUp .45s cubic-bezier(.22,.61,.36,1) both}
+body.drawer-open .rh-drawer nav.main button:nth-child(1){animation-delay:.05s}
+body.drawer-open .rh-drawer nav.main button:nth-child(2){animation-delay:.1s}
+body.drawer-open .rh-drawer nav.main button:nth-child(3){animation-delay:.15s}
+body.drawer-open .rh-drawer nav.main button:nth-child(4){animation-delay:.2s}
+body.drawer-open .rh-drawer nav.main button:nth-child(5){animation-delay:.25s}
+body.drawer-open .rh-drawer nav.main button:nth-child(6){animation-delay:.3s}
+body.drawer-open .rh-drawer nav.main button:nth-child(7){animation-delay:.35s}
+body.drawer-open .rh-drawer nav.main button:nth-child(8){animation-delay:.4s}
+body.drawer-open .rh-drawer nav.main button:nth-child(9){animation-delay:.45s}
+body.drawer-open{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.rh-drawer,.rh-backdrop,.rh-burger span{transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <div class="top-in">
+    <button class="rh-burger" id="rh-burger" aria-label="Menu" aria-expanded="false" aria-controls="rh-drawer"><span></span><span></span><span></span></button>
     <div class="brand">
       <img src="__IMG0__" alt="Park Hyatt RiseHY" />
       <div class="bt"><b>Park Hyatt RiseHY</b><span data-i="brandsub">Cuisine · Sushi · Marrakech</span></div>
@@ -217,6 +291,10 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
       <button data-lang="ar">عربي</button>
     </div>
   </div>
+</div></header>
+<div class="rh-backdrop" id="rh-backdrop" hidden></div>
+<aside class="rh-drawer" id="rh-drawer" aria-hidden="true">
+  <div class="rh-drawer-head"><b>Park Hyatt RiseHY</b><button class="rh-close" id="rh-close" aria-label="Fermer">✕</button></div>
   <nav class="main" id="mainnav">
     <button data-view="home" class="on" data-i="nav_home">Accueil</button>
     <button data-view="tfaya" class="tfaya-nav">Tfaya</button>
@@ -228,7 +306,7 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
     <button data-view="hygiene" data-i="nav_hygiene">Hygiène & bases</button>
     <button data-view="app" data-i="nav_app">Télécharger l'app</button>
   </nav>
-</div></header>
+</aside>
 
 <main class="wrap">
 
@@ -1376,5 +1454,55 @@ if(installBtn){ installBtn.addEventListener("click",function(){
 }); }
 </script>
 <script>document.querySelectorAll(".tfaya-item").forEach(function(d){var c=d.querySelector(".tfaya-card-img"),f=d.querySelector(".tfaya-detail .tfaya-photo");if(c&&f)c.src=f.src;});</script>
+<script>/* risehy-anim reveal on scroll/view-open */
+(function(){
+ try{
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js-anim');
+  var SEL='.card:not(.tfaya-dish-card),.f,.tfaya-item,.sec-head,.appcard';
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);
+      setTimeout(function(){e.target.style.transitionDelay='';},1000); } });
+  },{threshold:.06,rootMargin:'0px 0px -4% 0px'}):null;
+  function tag(root){
+    if(!root||!root.querySelectorAll) return;
+    var els=[];
+    if(root.nodeType===1 && root.matches && root.matches(SEL)) els.push(root);
+    root.querySelectorAll(SEL).forEach(function(el){els.push(el);});
+    els.forEach(function(el){
+      if(el.classList.contains('reveal')) return;
+      el.classList.add('reveal');
+      var sibs=el.parentElement?Array.prototype.indexOf.call(el.parentElement.children,el):0;
+      el.style.transitionDelay=((sibs%8)*60)+'ms';
+      if(io) io.observe(el); else el.classList.add('in');
+    });
+  }
+  function start(){ tag(document);
+    new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes&&m.addedNodes.forEach(function(n){if(n.nodeType===1)tag(n);});});})
+      .observe(document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
+ }catch(e){ document.documentElement.classList.remove('js-anim'); }
+})();
+</script>
+<script>/* rh-drawer toggle */
+(function(){
+ var burger=document.getElementById('rh-burger'),drawer=document.getElementById('rh-drawer'),
+     back=document.getElementById('rh-backdrop'),close=document.getElementById('rh-close');
+ if(!burger||!drawer||!back) return;
+ function setOpen(open){
+   if(open){ back.hidden=false; requestAnimationFrame(function(){document.body.classList.add('drawer-open');}); }
+   else{ document.body.classList.remove('drawer-open');
+     setTimeout(function(){ if(!document.body.classList.contains('drawer-open')) back.hidden=true; },380); }
+   burger.setAttribute('aria-expanded',open?'true':'false');
+   drawer.setAttribute('aria-hidden',open?'false':'true');
+ }
+ burger.addEventListener('click',function(){ setOpen(!document.body.classList.contains('drawer-open')); });
+ back.addEventListener('click',function(){ setOpen(false); });
+ if(close) close.addEventListener('click',function(){ setOpen(false); });
+ drawer.querySelectorAll('#mainnav button').forEach(function(b){ b.addEventListener('click',function(){ setOpen(false); }); });
+ document.addEventListener('keydown',function(e){ if(e.key==='Escape') setOpen(false); });
+})();
+</script>
 </body>
 </html>
