@@ -184,6 +184,14 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
 #install-steps.flash{outline:3px solid var(--accent);outline-offset:3px}
 @media(max-width:640px){.hero>img{height:min(78vh,600px)}.hero-logo{width:60px;height:60px;padding:5px;border-radius:16px;margin-bottom:10px}.hero .hc{padding:18px}.hero .hc p{font-size:.93rem}}
 [hidden]{display:none!important}
+
+nav.main button.tfaya-nav{flex:1 1 42%;background:var(--accent);color:#fff;border:2px solid var(--accent);font-size:1.25rem;font-weight:900;padding:16px 18px;box-shadow:var(--shadow)}
+nav.main button.tfaya-nav.on{background:var(--dark);color:#F0DFC2;border-color:var(--dark)}
+.btn-tfaya{font-size:1.2rem;font-weight:900;padding:16px 28px}
+.feat button.f.tfaya-card{background:var(--accent);color:#fff;border:2px solid var(--accent)}
+.feat button.f.tfaya-card p{color:#fff}
+.feat button.f.tfaya-card .go{color:#fff}
+@media(max-width:640px){nav.main button.tfaya-nav{flex:1 1 100%;font-size:1.35rem;padding:18px}}
 </style>
 </head>
 <body>
@@ -201,9 +209,9 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
   </div>
   <nav class="main" id="mainnav">
     <button data-view="home" class="on" data-i="nav_home">Accueil</button>
+    <button data-view="tfaya" class="tfaya-nav">Tfaya</button>
     <button data-view="asia" id="nav-asia">La cuisine asiatique</button>
     <button data-view="recipes" data-i="nav_recipes">Fiches techniques</button>
-    <button data-view="tfaya">Tfaya</button>
     <button data-view="sauces" data-i="nav_sauces">Sauces</button>
     <button data-view="gear" data-i="nav_gear">Matériel</button>
     <button data-view="story" data-i="nav_story">Histoire du sushi</button>
@@ -225,6 +233,7 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
       <h1 data-i="hero_title">La cuisine du Pavillon, expliquée fiche par fiche</h1>
       <p data-i="hero_sub">Toutes les fiches techniques de la station sushi & ceviche : ingrédients, quantités pour 10 portions, sauces, matériel et hygiène — en français, anglais et arabe.</p>
       <div class="row">
+        <button class="btn btn-a btn-tfaya" data-goto="tfaya">Tfaya</button>
         <button class="btn btn-a" data-goto="recipes" data-i="hero_b1">Voir les fiches techniques</button>
         <button class="btn btn-g" data-goto="story" data-i="hero_b2">L'histoire du sushi</button>
         <button class="btn btn-g" data-goto="app" data-i="hero_b3">Télécharger l'app</button>
@@ -238,6 +247,7 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
     <div class="stat"><b>3</b><span data-i="st4">Langues : FR · EN · عربي</span></div>
   </div>
   <div class="feat">
+    <button class="f tfaya-card" data-goto="tfaya"><h3>Tfaya</h3><p>Viande · Entrées · Poisson</p><span class="go" data-i="open">Ouvrir →</span></button>
     <button class="f" data-goto="recipes"><h3 data-i="f1t">Fiches techniques</h3><p data-i="f1d">Nigiri, rolls, ceviches, tiradito, poke bowl, tempura, burger… avec calculateur de portions.</p><span class="go" data-i="open">Ouvrir →</span></button>
     <button class="f" data-goto="sauces"><h3 data-i="f2t">Les sauces</h3><p data-i="f2d">Leche de tigre, ponzu, acevichada, limeña, nikkei, abura, aïolis… chaque sauce avec sa recette complète.</p><span class="go" data-i="open">Ouvrir →</span></button>
     <button class="f" data-goto="gear"><h3 data-i="f3t">Le matériel</h3><p data-i="f3d">Couteaux, hangiri, makisu, cuiseur à riz… à quoi sert chaque outil de la station sushi.</p><span class="go" data-i="open">Ouvrir →</span></button>
