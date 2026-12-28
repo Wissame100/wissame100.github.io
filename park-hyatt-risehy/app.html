@@ -38,8 +38,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<script>/* v9 cache-bust: force fresh page, old cached copy had oversized Tfaya button */
-(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=9(&|$)/.test(location.search)){location.replace(location.pathname+'?v=9'+location.hash);}}catch(e){}})();
+<script>/* v10 cache-bust: force fresh page, old cached copy had oversized Tfaya button */
+(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=10(&|$)/.test(location.search)){location.replace(location.pathname+'?v=10'+location.hash);}}catch(e){}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -48,8 +48,8 @@
 <meta name="theme-color" content="#1C1611" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-title" content="Park Hyatt RiseHY" />
-<title>Park Hyatt RiseHY — Cuisine & Sushi</title>
+<meta name="apple-mobile-web-app-title" content="Park Hyatt Marrakech" />
+<title>Park Hyatt Marrakech — Cuisine & Sushi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@ button{font:inherit;cursor:pointer}
 header.top{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;gap:12px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
-.brand img{width:52px;height:52px;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:#000;padding:3px}
+.brand img{width:104px;height:42px;object-fit:contain;border-radius:10px;border:1px solid var(--line);background:#fff;padding:4px 8px}
 .brand .bt{line-height:1.1}
 .brand .bt b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.3rem;letter-spacing:.02em}
 html[lang="ar"] .brand .bt b{font-family:"Cairo",sans-serif;font-size:1.1rem}
@@ -177,9 +177,9 @@ html[lang="ar"] .gtitle{font-family:"Cairo",sans-serif;font-size:1.1rem}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--ink2);font-size:.88rem;text-align:center}
 a.ext{color:var(--accent);font-weight:700}
 .note{font-size:.85rem;color:var(--ink2);background:var(--accent-soft);border-radius:12px;padding:12px 14px;margin-top:14px}
-.hero-logo{width:96px;height:96px;object-fit:contain;background:#000;padding:7px;border-radius:22px;border:1px solid rgba(255,255,255,.4);margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hero-logo{width:300px;max-width:82%;height:auto;object-fit:contain;background:#fff;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.4);margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .appcard{background:var(--dark);color:#F3E9DA;border:1px solid var(--dark2);border-radius:24px;padding:28px 20px;margin-top:16px;text-align:center;box-shadow:var(--shadow)}
-.appcard .appicon{width:156px;height:156px;object-fit:contain;background:#000;padding:10px;border-radius:30px;border:1px solid rgba(255,255,255,.25);margin:0 auto}
+.appcard .appicon{width:300px;max-width:88%;height:auto;object-fit:contain;background:#fff;padding:14px 18px;border-radius:18px;border:1px solid rgba(255,255,255,.25);margin:0 auto}
 .appcard .appname{font-family:"Cormorant Garamond",serif;font-size:1.7rem;margin:14px 0 2px;color:#FFF6E8}
 html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35rem}
 .appcard p{color:#CDBBA4;margin:0 auto 18px;max-width:520px;font-size:.95rem}
@@ -188,7 +188,7 @@ html[lang="ar"] .appcard .appname{font-family:"Cairo",sans-serif;font-size:1.35r
 .plain ol{margin:6px 0;padding-inline-start:22px}
 .plain ol li{margin:4px 0}
 #install-steps.flash{outline:3px solid var(--accent);outline-offset:3px}
-@media(max-width:640px){.hero>img{height:min(78vh,600px)}.hero-logo{width:60px;height:60px;padding:5px;border-radius:16px;margin-bottom:10px}.hero .hc{padding:18px}.hero .hc p{font-size:.93rem}}
+@media(max-width:640px){.hero>img{height:min(78vh,600px)}.hero-logo{width:210px;max-width:82%;height:auto;padding:8px 12px;border-radius:12px;margin-bottom:10px}.hero .hc{padding:18px}.hero .hc p{font-size:.93rem}}
 [hidden]{display:none!important}
 
 /* Tfaya button: normal size, same as other nav buttons */
@@ -283,8 +283,8 @@ body.drawer-open{overflow:hidden}
   <div class="top-in">
     <button class="rh-burger" id="rh-burger" aria-label="Menu" aria-expanded="false" aria-controls="rh-drawer"><span></span><span></span><span></span></button>
     <div class="brand">
-      <img src="__IMG0__" alt="Park Hyatt RiseHY" />
-      <div class="bt"><b>Park Hyatt RiseHY</b><span data-i="brandsub">Cuisine · Sushi · Marrakech</span></div>
+      <img src="__IMG0__" alt="Park Hyatt Marrakech" />
+      <div class="bt"><b>Park Hyatt Marrakech</b><span data-i="brandsub">Cuisine · Sushi · Marrakech</span></div>
     </div>
     <div class="langs" role="group" aria-label="Language">
       <button data-lang="fr" class="on">FR</button>
@@ -295,7 +295,7 @@ body.drawer-open{overflow:hidden}
 </div></header>
 <div class="rh-backdrop" id="rh-backdrop" hidden></div>
 <aside class="rh-drawer" id="rh-drawer" aria-hidden="true">
-  <div class="rh-drawer-head"><b>Park Hyatt RiseHY</b><button class="rh-close" id="rh-close" aria-label="Fermer">✕</button></div>
+  <div class="rh-drawer-head"><b>Park Hyatt Marrakech</b><button class="rh-close" id="rh-close" aria-label="Fermer">✕</button></div>
   <nav class="main" id="mainnav">
     <button data-view="home" class="on" data-i="nav_home">Accueil</button>
     <button data-view="tfaya" class="tfaya-nav">Tfaya</button>
@@ -317,7 +317,7 @@ body.drawer-open{overflow:hidden}
     <img src="__IMG1__" alt="Assiette de nigiri, sélection omakase" />
     <div class="veil"></div>
     <div class="hc">
-      <img class="hero-logo" src="__IMG0__" alt="Logo Park Hyatt RiseHY" />
+      <img class="hero-logo" src="__IMG0__" alt="Logo Park Hyatt Marrakech" />
       <div class="kick" data-i="hero_kick">Park Hyatt Marrakech · Issam Rhachi</div>
       <h1 data-i="hero_title">La cuisine du Pavillon, expliquée fiche par fiche</h1>
       <p data-i="hero_sub">Toutes les fiches techniques de la station sushi & ceviche : ingrédients, quantités pour 10 portions, sauces, matériel et hygiène — en français, anglais et arabe.</p>
@@ -466,14 +466,14 @@ body.drawer-open{overflow:hidden}
 
 <!-- APP / INSTALL -->
 <section class="view" id="v-app">
-  <div class="sec-head"><h2 data-i="app_title">Installer Park Hyatt RiseHY sur votre téléphone</h2><p data-i="app_sub">Installez l'application sur l'écran d'accueil de votre téléphone : votre logo RiseHY devient son icône, et elle s'ouvre en plein écran avec toutes les fiches — comme une application téléchargée.</p></div>
+  <div class="sec-head"><h2 data-i="app_title">Installer Park Hyatt Marrakech sur votre téléphone</h2><p data-i="app_sub">Installez l'application sur l'écran d'accueil de votre téléphone : votre logo Park Hyatt Marrakech devient son icône, et elle s'ouvre en plein écran avec toutes les fiches — comme une application téléchargée.</p></div>
   <div class="appcard">
-    <img class="appicon" src="__IMG0__" alt="Logo Park Hyatt RiseHY" />
-    <div class="appname">Park Hyatt RiseHY</div>
+    <img class="appicon" src="__IMG0__" alt="Logo Park Hyatt Marrakech" />
+    <div class="appname">Park Hyatt Marrakech</div>
     <p data-i="app_card_d">Touchez le bouton : si votre navigateur propose l'installation, elle se fait en un toucher. Sinon, suivez les étapes ci-dessous — l'icône installée sera votre logo, celui que vous avez envoyé.</p>
     <button class="btn btn-a btn-dl" id="installBtn">↓&nbsp;<span data-i="app_btn">Installer l'application</span></button>
     <p class="note" id="installedNote" hidden data-i="app_done" style="text-align:center">L'application est installée sur votre téléphone.</p>
-    <br /><a class="logo-dl" href="__IMG0__" download="park-hyatt-risehy-logo.jpg" data-i="app_logo_dl">Télécharger votre logo (fichier image)</a>
+    <br /><a class="logo-dl" href="__IMG0__" download="park-hyatt-marrakech-logo.jpg" data-i="app_logo_dl">Télécharger votre logo (fichier image)</a>
   </div>
   <div class="plain" id="install-steps">
     <h3 data-i="app_steps_t">Si le bouton ne lance pas l'installation (Android · Chrome)</h3>
@@ -481,7 +481,7 @@ body.drawer-open{overflow:hidden}
       <li data-i="app_s1">Ouvrez cette page dans Chrome sur votre téléphone.</li>
       <li data-i="app_s2">Touchez le menu ⋮ en haut à droite du navigateur.</li>
       <li data-i="app_s3">Touchez « Installer l'application » ou « Ajouter à l'écran d'accueil ».</li>
-      <li data-i="app_s4">Confirmez : l'icône RiseHY — votre logo — apparaît sur l'écran d'accueil.</li>
+      <li data-i="app_s4">Confirmez : l'icône Park Hyatt Marrakech — votre logo — apparaît sur l'écran d'accueil.</li>
     </ol>
     <h3 data-i="app_ios_t">Sur iPhone (Safari)</h3>
     <ol>
@@ -492,7 +492,7 @@ body.drawer-open{overflow:hidden}
 </section>
 
 </main>
-<footer><div class="wrap"><span data-i="foot">Park Hyatt RiseHY — fiches du Park Hyatt Marrakech, station Issam Rhachi. Quantités fidèles aux fiches techniques fournies.</span></div></footer>
+<footer><div class="wrap"><span data-i="foot">Park Hyatt Marrakech — fiches du Park Hyatt Marrakech, station Issam Rhachi. Quantités fidèles aux fiches techniques fournies.</span></div></footer>
 <script>
 var I = {
 fr:{brandsub:"Cuisine · Sushi · Marrakech",nav_home:"Accueil",nav_recipes:"Fiches techniques",nav_sauces:"Sauces",nav_gear:"Matériel",nav_story:"Histoire du sushi",nav_hygiene:"Hygiène & bases",
@@ -504,9 +504,9 @@ sau_title:"Les sauces",sau_sub:"Toutes les sauces et préparations de base qui r
 gear_title:"Le matériel de la station sushi",gear_sub:"Chaque outil a son rôle : découpe, façonnage, cuisson du riz et dressage.",
 story_title:"L'histoire du sushi",story_sub:"Comment le sushi est devenu ce qu'on sert aujourd'hui : du poisson fermenté du VIIIᵉ siècle au nigiri d'Edo, puis à l'icône mondiale.",def_t:"C'est quoi, le sushi ?",def_d:"Un plat traditionnel japonais composé de riz vinaigré (shari) associé à du poisson cru, des fruits de mer ou des légumes, parfois enveloppé d'une feuille d'algue nori. Né en Asie du Sud-Est et en Chine comme méthode de conservation du poisson dans le riz fermenté, il a été introduit au Japon ; au XIXᵉ siècle à Tokyo, le chef Hanaya Yohei crée le sushi moderne comme cuisine de rue.",video:"▶ Vidéo citée dans le document « Sushi »",types_t:"Les types de sushi",sashimi_note:"Le sashimi n'est pas un sushi : c'est la chair de poisson pure, sans riz, présentée pour apprécier la saveur authentique et la qualité du poisson.",
 hyg_title:"Hygiène & bases du sushi",hyg_sub:"Les ingrédients de base et les règles qui protègent le produit cru, de la réception au dressage.",rules_t:"Règles d'hygiène de la station",
-foot:"Park Hyatt RiseHY — fiches du Park Hyatt Marrakech, station Issam Rhachi. Quantités fidèles aux fiches techniques fournies.",
+foot:"Park Hyatt Marrakech — fiches du Park Hyatt Marrakech, station Issam Rhachi. Quantités fidèles aux fiches techniques fournies.",
 portions:"portions",base:"Base",ing:"Ingrédient",qty:"Quantité",unit:"Unité",back:"← Toutes les fiches",progression:"Progression",for_portions:"Recalculer pour :",used_in:"Utilisée dans :",cat_all:"Tout",nores:"Aucune fiche ne correspond à la recherche.",
-nav_app:"Télécharger l'app",hero_b3:"Télécharger l'app",app_title:"Installer Park Hyatt RiseHY sur votre téléphone",app_sub:"Installez l'application sur l'écran d'accueil de votre téléphone : votre logo RiseHY devient son icône, et elle s'ouvre en plein écran avec toutes les fiches — comme une application téléchargée.",app_card_d:"Touchez le bouton pour afficher les étapes d'installation : en moins d'une minute, l'application est sur votre écran d'accueil — et son icône sera votre logo, celui que vous avez envoyé.",app_btn:"Installer l'application",app_done:"L'application est installée sur votre téléphone.",app_logo_dl:"Télécharger votre logo (fichier image)",app_steps_t:"Si le bouton ne lance pas l'installation (Android · Chrome)",app_s1:"Ouvrez cette page dans Chrome sur votre téléphone.",app_s2:"Touchez le menu ⋮ en haut à droite du navigateur.",app_s3:"Touchez « Installer l'application » ou « Ajouter à l'écran d'accueil ».",app_s4:"Confirmez : l'icône RiseHY — votre logo — apparaît sur l'écran d'accueil.",app_ios_t:"Sur iPhone (Safari)",app_ios1:"Ouvrez cette page dans Safari, puis touchez le bouton Partager.",app_ios2:"Touchez « Sur l'écran d'accueil », puis « Ajouter »."},
+nav_app:"Télécharger l'app",hero_b3:"Télécharger l'app",app_title:"Installer Park Hyatt Marrakech sur votre téléphone",app_sub:"Installez l'application sur l'écran d'accueil de votre téléphone : votre logo Park Hyatt Marrakech devient son icône, et elle s'ouvre en plein écran avec toutes les fiches — comme une application téléchargée.",app_card_d:"Touchez le bouton pour afficher les étapes d'installation : en moins d'une minute, l'application est sur votre écran d'accueil — et son icône sera votre logo, celui que vous avez envoyé.",app_btn:"Installer l'application",app_done:"L'application est installée sur votre téléphone.",app_logo_dl:"Télécharger votre logo (fichier image)",app_steps_t:"Si le bouton ne lance pas l'installation (Android · Chrome)",app_s1:"Ouvrez cette page dans Chrome sur votre téléphone.",app_s2:"Touchez le menu ⋮ en haut à droite du navigateur.",app_s3:"Touchez « Installer l'application » ou « Ajouter à l'écran d'accueil ».",app_s4:"Confirmez : l'icône Park Hyatt Marrakech — votre logo — apparaît sur l'écran d'accueil.",app_ios_t:"Sur iPhone (Safari)",app_ios1:"Ouvrez cette page dans Safari, puis touchez le bouton Partager.",app_ios2:"Touchez « Sur l'écran d'accueil », puis « Ajouter »."},
 en:{brandsub:"Kitchen · Sushi · Marrakech",nav_home:"Home",nav_recipes:"Recipe sheets",nav_sauces:"Sauces",nav_gear:"Equipment",nav_story:"History of sushi",nav_hygiene:"Hygiene & basics",
 hero_kick:"Park Hyatt Marrakech · Issam Rhachi",hero_title:"The Pavillon kitchen, explained sheet by sheet",hero_sub:"Every technical sheet of the sushi & ceviche station: ingredients, quantities for 10 portions (except the Shari, counted by the kilo: 1 kg rice = 1 L water and 330 g rice vinegar), sauces, equipment and hygiene — in French, English and Arabic.",hero_b1:"See the recipe sheets",hero_b2:"The history of sushi",
 st1:"Recipe sheets",st2:"Sauces & preparations",st3:"Portions per sheet (Shari: by the kilo)",st4:"Languages: FR · EN · عربي",
@@ -516,9 +516,9 @@ sau_title:"The sauces",sau_sub:"Every sauce and base preparation used across the
 gear_title:"Sushi station equipment",gear_sub:"Every tool has a job: cutting, shaping, rice cooking and plating.",
 story_title:"The history of sushi",story_sub:"How sushi became what we serve today: from 8th-century fermented fish to Edo nigiri, then a global icon.",def_t:"What is sushi?",def_d:"A traditional Japanese dish of vinegared rice (shari) paired with raw fish, seafood or vegetables, sometimes wrapped in a sheet of nori seaweed. It began in Southeast Asia and China as a way to preserve fish in fermented rice, then reached Japan; in 19th-century Tokyo, chef Hanaya Yohei created modern sushi as street food.",video:"▶ Video cited in the “Sushi” document",types_t:"Types of sushi",sashimi_note:"Sashimi is not sushi: it is pure fish flesh, without rice, presented to appreciate the authentic flavour and quality of the fish.",
 hyg_title:"Hygiene & sushi basics",hyg_sub:"The base ingredients and the rules that protect raw product, from delivery to plating.",rules_t:"Station hygiene rules",
-foot:"Park Hyatt RiseHY — Park Hyatt Marrakech sheets, Issam Rhachi station. Quantities faithful to the technical sheets provided.",
+foot:"Park Hyatt Marrakech — Park Hyatt Marrakech sheets, Issam Rhachi station. Quantities faithful to the technical sheets provided.",
 portions:"portions",base:"Base",ing:"Ingredient",qty:"Quantity",unit:"Unit",back:"← All sheets",progression:"Method",for_portions:"Recalculate for:",used_in:"Used in:",cat_all:"All",nores:"No sheet matches your search.",
-nav_app:"Get the app",hero_b3:"Get the app",app_title:"Install Park Hyatt RiseHY on your phone",app_sub:"Install the app on your phone's home screen: your RiseHY logo becomes its icon, and it opens full-screen with every recipe sheet — like a downloaded app.",app_card_d:"Tap the button to see the installation steps: in under a minute the app is on your home screen — and its icon will be your logo, the one you sent.",app_btn:"Install the app",app_done:"The app is installed on your phone.",app_logo_dl:"Download your logo (image file)",app_steps_t:"If the button does not start the installation (Android · Chrome)",app_s1:"Open this page in Chrome on your phone.",app_s2:"Tap the ⋮ menu at the top right of the browser.",app_s3:"Tap “Install app” or “Add to Home screen”.",app_s4:"Confirm: the RiseHY icon — your logo — appears on your home screen.",app_ios_t:"On iPhone (Safari)",app_ios1:"Open this page in Safari, then tap the Share button.",app_ios2:"Tap “Add to Home Screen”, then “Add”."},
+nav_app:"Get the app",hero_b3:"Get the app",app_title:"Install Park Hyatt Marrakech on your phone",app_sub:"Install the app on your phone's home screen: your Park Hyatt Marrakech logo becomes its icon, and it opens full-screen with every recipe sheet — like a downloaded app.",app_card_d:"Tap the button to see the installation steps: in under a minute the app is on your home screen — and its icon will be your logo, the one you sent.",app_btn:"Install the app",app_done:"The app is installed on your phone.",app_logo_dl:"Download your logo (image file)",app_steps_t:"If the button does not start the installation (Android · Chrome)",app_s1:"Open this page in Chrome on your phone.",app_s2:"Tap the ⋮ menu at the top right of the browser.",app_s3:"Tap “Install app” or “Add to Home screen”.",app_s4:"Confirm: the Park Hyatt Marrakech icon — your logo — appears on your home screen.",app_ios_t:"On iPhone (Safari)",app_ios1:"Open this page in Safari, then tap the Share button.",app_ios2:"Tap “Add to Home Screen”, then “Add”."},
 ar:{brandsub:"المطبخ · السوشي · مراكش",nav_home:"الرئيسية",nav_recipes:"الوصفات التقنية",nav_sauces:"الصلصات",nav_gear:"المعدات",nav_story:"تاريخ السوشي",nav_hygiene:"النظافة والأساسيات",
 hero_kick:"بارك حياة مراكش · عصام الراشي",hero_title:"مطبخ البافيون، مشروح وصفة بوصفة",hero_sub:"جميع الوصفات التقنية لقسم السوشي والسيفيتشي: المكونات، المقادير لـ10 حصص (عدا الشاري، يُحسب بالكيلو: 1 كغ أرز = 1 لتر ماء و330 غ خل أرز)، الصلصات، المعدات والنظافة — بالفرنسية والإنجليزية والعربية.",hero_b1:"شاهد الوصفات التقنية",hero_b2:"تاريخ السوشي",
 st1:"وصفات تقنية",st2:"صلصات وتحضيرات",st3:"حصص في كل وصفة (الشاري: بالكيلو)",st4:"اللغات: فرنسية · إنجليزية · عربية",
@@ -530,7 +530,7 @@ story_title:"تاريخ السوشي",story_sub:"كيف وصل السوشي إل
 hyg_title:"النظافة وأساسيات السوشي",hyg_sub:"المكونات الأساسية والقواعد التي تحمي المنتج النيئ، من الاستلام إلى التقديم.",rules_t:"قواعد النظافة في القسم",
 foot:"بارك حياة رايز HY — وصفات بارك حياة مراكش، قسم عصام الراشي. المقادير مطابقة للوصفات التقنية المقدَّمة.",
 portions:"حصص",base:"الأساس",ing:"المكوّن",qty:"الكمية",unit:"الوحدة",back:"← كل الوصفات",progression:"طريقة التحضير",for_portions:"أعد الحساب لـ:",used_in:"تُستعمل في:",cat_all:"الكل",nores:"لا توجد وصفة مطابقة للبحث.",
-nav_app:"تحميل التطبيق",hero_b3:"حمّل التطبيق",app_title:"ثبّت Park Hyatt RiseHY على هاتفك",app_sub:"ثبّت التطبيق على الشاشة الرئيسية لهاتفك: يصبح شعار RiseHY الخاص بك أيقونته، ويفتح بملء الشاشة مع جميع الوصفات — مثل تطبيق محمّل.",app_card_d:"اضغط الزر لعرض خطوات التثبيت: في أقل من دقيقة يصبح التطبيق على شاشتك الرئيسية — وأيقونته ستكون شعارك، الذي أرسلته.",app_btn:"تثبيت التطبيق",app_done:"تم تثبيت التطبيق على هاتفك.",app_logo_dl:"تحميل شعارك (ملف صورة)",app_steps_t:"إذا لم يُطلق الزر التثبيت (أندرويد · كروم)",app_s1:"افتح هذه الصفحة في كروم على هاتفك.",app_s2:"اضغط قائمة ⋮ في أعلى المتصفح.",app_s3:"اضغط «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».",app_s4:"أكّد: ستظهر أيقونة RiseHY — شعارك — على الشاشة الرئيسية.",app_ios_t:"على آيفون (سفاري)",app_ios1:"افتح هذه الصفحة في سفاري، ثم اضغط زر المشاركة.",app_ios2:"اضغط «على الشاشة الرئيسية»، ثم «إضافة»."}
+nav_app:"تحميل التطبيق",hero_b3:"حمّل التطبيق",app_title:"ثبّت Park Hyatt Marrakech على هاتفك",app_sub:"ثبّت التطبيق على الشاشة الرئيسية لهاتفك: يصبح شعار Park Hyatt Marrakech الخاص بك أيقونته، ويفتح بملء الشاشة مع جميع الوصفات — مثل تطبيق محمّل.",app_card_d:"اضغط الزر لعرض خطوات التثبيت: في أقل من دقيقة يصبح التطبيق على شاشتك الرئيسية — وأيقونته ستكون شعارك، الذي أرسلته.",app_btn:"تثبيت التطبيق",app_done:"تم تثبيت التطبيق على هاتفك.",app_logo_dl:"تحميل شعارك (ملف صورة)",app_steps_t:"إذا لم يُطلق الزر التثبيت (أندرويد · كروم)",app_s1:"افتح هذه الصفحة في كروم على هاتفك.",app_s2:"اضغط قائمة ⋮ في أعلى المتصفح.",app_s3:"اضغط «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».",app_s4:"أكّد: ستظهر أيقونة Park Hyatt Marrakech — شعارك — على الشاشة الرئيسية.",app_ios_t:"على آيفون (سفاري)",app_ios1:"افتح هذه الصفحة في سفاري، ثم اضغط زر المشاركة.",app_ios2:"اضغط «على الشاشة الرئيسية»، ثم «إضافة»."}
 };
 var CATS={
  nigiri:{fr:"Nigiri",en:"Nigiri",ar:"نيغيري"},
