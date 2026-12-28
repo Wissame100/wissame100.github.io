@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Park Hyatt RiseHY — Télécharger l'APK</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;min-height:100vh;display:grid;place-items:center;background:#111;color:#f5f5f5;text-align:center;padding:24px}
+  button{font-size:18px;padding:14px 28px;border:0;border-radius:12px;background:#c9a227;color:#111;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.5}
+  p{color:#bbb}
+</style>
+</head>
+<body>
+<main>
+  <h1>Park Hyatt RiseHY</h1>
+  <p id="status">Version 1.8 — avec les 41 fiches Tfaya</p>
+  <button id="dl">Télécharger l'APK (Android)</button>
+</main>
+<script>
+const btn = document.getElementById('dl');
+const status = document.getElementById('status');
+btn.addEventListener('click', async () => {
+  btn.disabled = true;
+  status.textContent = 'Téléchargement en cours…';
+  try {
+    const res = await fetch('ParkHyattRiseHY.apk.b64.txt');
+    if (!res.ok) throw new Error(res.status);
+    const b64 = (await res.text()).replace(/\s+/g, '');
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const url = URL.createObjectURL(new Blob([bytes], {type: 'application/vnd.android.package-archive'}));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'ParkHyattRiseHY.apk';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+    status.textContent = 'C\'est prêt — ouvre le fichier téléchargé pour installer.';
+  } catch (e) {
+    status.textContent = 'Ça n\'a pas marché. Réessaie avec le wifi.';
+  }
+  btn.disabled = false;
+});
+</script>
+</body>
+</html>
