@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="fr" dir="ltr">
 <head>
-<script src="imgmap.js?v=13"></script>
+<script src="imgmap.js?v=14"></script>
+<script src="img/background.js?v=14"></script>
 <script>
 (function(){
   function fix(el){
@@ -38,8 +39,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<script>/* v10 cache-bust: force fresh page, old cached copy had oversized Tfaya button */
-(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=12(&|$)/.test(location.search)){location.replace(location.pathname+'?v=12'+location.hash);}}catch(e){}})();
+<script>/* v14 cache-bust: restaurant background */
+(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=14(&|$)/.test(location.search)){location.replace(location.pathname+'?v=14'+location.hash);}}catch(e){}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -287,6 +288,27 @@ body.drawer-open{overflow:hidden}
 .tfaya-sub:not([open])>summary.gtitle::after{content:'▸'}
 .tfaya-detail table.ing td,.tfaya-detail table.ing th{padding:8px 10px;line-height:1.5;vertical-align:top;overflow-wrap:anywhere}
 @media(max-width:640px){.tfaya-detail{padding:6px 12px 14px}.tfaya-detail table.ing{font-size:.95rem}.tfaya-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}}
+
+/* v14: restaurant interior background, fixed cover + dark overlay */
+:root{--card:rgba(255,253,248,.93);--bg2:rgba(241,233,222,.90);--chip:rgba(239,231,219,.92);--accent-soft:rgba(243,230,216,.92)}
+html{background:#171310}
+body{background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(16,11,7,.74),rgba(16,11,7,.85)),var(--bgimg);background-position:center;background-size:cover;background-repeat:no-repeat}
+header.top{background:rgba(250,246,240,.92)}
+.rh-drawer{background:rgba(250,246,240,.97)}
+.feat .f,.appcard{background:rgba(28,22,17,.88)}
+.sec-head h2{color:#FFF9F0;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.sec-head p{color:#EADFC9;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.tl::before{background:rgba(255,255,255,.28)}
+.tl .ev h3{color:#FFF9F0;text-shadow:0 2px 12px rgba(0,0,0,.55)}
+.tl .ev p{color:#E6D8C0;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+footer{color:#DCCDB2;border-top-color:rgba(255,255,255,.20);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media (prefers-color-scheme: dark){
+  :root{--card:rgba(36,30,25,.92);--bg2:rgba(30,25,21,.90);--chip:rgba(44,36,29,.92);--accent-soft:rgba(51,40,30,.92)}
+  body::before{background:linear-gradient(rgba(12,8,5,.82),rgba(12,8,5,.90)),var(--bgimg);background-position:center;background-size:cover;background-repeat:no-repeat}
+  header.top{background:rgba(23,19,16,.92)}
+  .rh-drawer{background:rgba(30,25,21,.97)}
+}
 </style>
 </head>
 <body>
