@@ -24,9 +24,8 @@ btn.addEventListener('click', async () => {
   btn.disabled = true;
   status.textContent = 'Téléchargement en cours…';
   try {
-    const res = await fetch('ParkHyattRiseHY.apk.b64.txt');
-    if (!res.ok) throw new Error(res.status);
-    const b64 = (await res.text()).replace(/\s+/g, '');
+    const parts = await Promise.all(['ParkHyattRiseHY.apk.b64.1.txt','ParkHyattRiseHY.apk.b64.2.txt'].map(async u => { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return r.text(); }));
+    const b64 = parts.join('').replace(/\s+/g, '');
     const bin = atob(b64);
     const bytes = new Uint8Array(bin.length);
     for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
