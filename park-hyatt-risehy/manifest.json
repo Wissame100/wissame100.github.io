@@ -3,7 +3,7 @@
   "short_name": "Park Hyatt",
   "description": "Manuel des recettes · Tfaya · Pavillon",
   "lang": "fr",
-  "start_url": "./app.html?v=16",
+  "start_url": "./app.html?v=18",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -28,5 +28,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "id": "./app.html?v=18"
 }
