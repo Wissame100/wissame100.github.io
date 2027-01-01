@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="fr" dir="ltr">
 <head>
-<script src="imgmap.js?v=14"></script>
-<script src="img/background.js?v=14"></script>
+<script src="imgmap.js?v=15"></script>
+<script src="img/background.js?v=15"></script>
 <script>
 (function(){
   function fix(el){
@@ -39,8 +39,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<script>/* v14 cache-bust: restaurant background */
-(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=14(&|$)/.test(location.search)){location.replace(location.pathname+'?v=14'+location.hash);}}catch(e){}})();
+<script>/* v15 cache-bust: compact header */
+(function(){try{if(location.protocol.indexOf('http')===0 && !/[?&]v=15(&|$)/.test(location.search)){location.replace(location.pathname+'?v=15'+location.hash);}}catch(e){}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -308,6 +308,25 @@ footer{color:#DCCDB2;border-top-color:rgba(255,255,255,.20);text-shadow:0 1px 8p
   body::before{background:linear-gradient(rgba(12,8,5,.82),rgba(12,8,5,.90)),var(--bgimg);background-position:center;background-size:cover;background-repeat:no-repeat}
   header.top{background:rgba(23,19,16,.92)}
   .rh-drawer{background:rgba(30,25,21,.97)}
+}
+
+/* Compact header v15: single row on phone */
+header.top .top-in{flex-wrap:nowrap;gap:8px;padding:6px 0;min-height:52px}
+header.top .rh-burger{width:40px;height:40px;border-radius:10px;gap:4px}
+header.top .brand{flex:1 1 auto;gap:8px;overflow:hidden}
+header.top .brand img{width:72px;max-height:30px;flex:0 0 auto}
+header.top .brand .bt{min-width:0;overflow:hidden}
+header.top .brand .bt b{font-size:1rem;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.top .brand .bt span{display:block;font-size:.56rem;line-height:1.15;letter-spacing:.08em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.top .langs{flex:0 0 auto;padding:2px}
+header.top .langs button{padding:4px 8px;font-size:.75rem;min-height:30px}
+@media(max-width:640px){
+ header.top .wrap{padding:0 10px}
+ header.top .brand img{width:58px;max-height:24px}
+ header.top .brand{gap:6px}
+ header.top .brand .bt b{font-size:.9rem}
+ header.top .brand .bt span{font-size:.48rem;letter-spacing:.03em}
+ header.top .langs button{padding:4px 7px}
 }
 </style>
 </head>
